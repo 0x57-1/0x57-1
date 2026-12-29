@@ -1,6 +1,6 @@
 ### Luis (`0x57-1`)
 
-Software engineer building **[PubWeb.ai](https://pubweb.ai)** — the publisher platform from Ad Manager to ROI — and open-source developer tooling for multi-agent coding workflows.
+Founder & software engineer at **[PubWeb.ai](https://pubweb.ai)** — a publisher platform connecting Google Ad Manager, attribution, AI dynamic pricing, push notifications, and privacy-first mobile SDKs. Alongside PubWeb, I build open-source developer tooling for multi-agent coding workflows.
 
 #### Open-Source Projects
 
@@ -12,6 +12,6 @@ Software engineer building **[PubWeb.ai](https://pubweb.ai)** — the publisher 
 
 TypeScript · Node.js · Swift · Kotlin · Rust · PHP / Laravel · Python
 
-#### Links
+#### Contact & Links
 
-[PubWeb.ai](https://pubweb.ai) · [Dev.to](https://dev.to/0x571) · [TabNews](https://www.tabnews.com.br/0x571) · [agentskill.sh](https://agentskill.sh/@0x57-1)
+[PubWeb.ai](https://pubweb.ai) · [Dev.to](https://dev.to/0x571) · [agentskill.sh](https://agentskill.sh/@0x57-1) · `talk@pubweb.ai`
